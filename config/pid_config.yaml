@@ -1,0 +1,16 @@
+pid_controller_node:
+  ros__parameters:
+    Kp: 1.0
+    Ki: 0.0
+    Kd: 0.0
+    setpoint: 60.0
+    output_min: 40
+    output_max: 100
+
+udp_bridge_node:
+  ros__parameters:
+    robot_ip: "172.30.0.1"
+    robot_port: 1025
+    output_min: 40
+    output_max: 100
+    safe_stop_value: 0
